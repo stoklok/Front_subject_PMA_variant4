@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Лабораторна робота №5: події та регулярні вирази в JavaScript. Пінчук М. А., ІА-42">
+    <title>Пінчук М. А., група ІА-42, ЛР-5</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <h1>Лабораторна робота №5. Варіант 4</h1>
+
+    <!-- ===== Завдання 1 ===== -->
+    <section>
+        <h2>Завдання 1. Форма з перевіркою регулярними виразами</h2>
+
+        <form id="student-form" novalidate>
+            <div class="form-row" id="row-pib">
+                <label for="pib">ПІБ</label>
+                <input type="text" id="pib" name="pib" placeholder="Пінчук М.А.">
+            </div>
+
+            <div class="form-row" id="row-idcard">
+                <label for="idcard">ID-card</label>
+                <input type="text" id="idcard" name="idcard" placeholder="КВ №123456">
+            </div>
+
+            <div class="form-row" id="row-faculty">
+                <label for="faculty">Факультет</label>
+                <input type="text" id="faculty" name="faculty" placeholder="ФІОТ">
+            </div>
+
+            <div class="form-row" id="row-birth">
+                <label for="birth">Дата народж.</label>
+                <input type="text" id="birth" name="birth" placeholder="13.09.2007">
+            </div>
+
+            <div class="form-row" id="row-address">
+                <label for="address">Адреса</label>
+                <input type="text" id="address" name="address" placeholder="м. 123456">
+            </div>
+
+            <button type="submit">Перевірити</button>
+            <p id="form-message" class="message"></p>
+        </form>
+    </section>
+
+    <!-- ===== Завдання 2 ===== -->
+    <section>
+        <h2>Завдання 2. Таблиця 6×6</h2>
+        <p>
+            Наведення на клітинку <strong>4</strong> — випадковий колір;
+            click — колір з палітри; dblclick — зміна кольору клітинок побічної діагоналі.
+        </p>
+
+        <label class="palette">
+            Палітра: <input type="color" id="palette" value="#4a90d9">
+        </label>
+
+        <table id="grid"></table>
+    </section>
+
+</body>
+</html>
