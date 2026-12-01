@@ -3,6 +3,8 @@ const API_URL = "https://randomuser.me/api/?results=5";
 const fields = [
     { label: "Name", get: (u) => `${u.name.first} ${u.name.last}` },
     { label: "City", get: (u) => u.location.city },
+    { label: "Postcode", get: (u) => u.location.postcode },
+    { label: "Phone", get: (u) => u.phone },
 ];
 
 const button = document.getElementById("download");

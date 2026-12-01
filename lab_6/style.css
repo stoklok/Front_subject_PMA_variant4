@@ -50,19 +50,24 @@ body {
 .users {
     display: flex;
     flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    padding: 12px;
 }
 
 .card {
-    flex: 1 1 180px;
+    width: 200px;
     background-color: #343a40;
     color: #fff;
+    border-radius: 6px;
 }
 
 .card img {
     display: block;
-    width: 100%;
-    aspect-ratio: 1 / 1;
-    object-fit: cover;
+    width: 128px;
+    height: 128px;
+    margin: 16px auto 0;
+    border-radius: 50%;
 }
 
 .card .info {
