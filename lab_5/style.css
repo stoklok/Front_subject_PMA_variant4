@@ -7,7 +7,6 @@ section {
     margin-bottom: 40px;
 }
 
-/* ---------- Завдання 1 ---------- */
 #student-form {
     display: flex;
     flex-direction: column;
@@ -30,7 +29,6 @@ section {
     font-size: 15px;
 }
 
-/* рядок з помилкою */
 .form-row.error {
     background-color: #ffe0e0;
     border-color: #d33;
@@ -50,7 +48,6 @@ section {
     color: #d33;
 }
 
-/* ---------- Завдання 2 ---------- */
 .palette {
     display: inline-block;
     margin-bottom: 12px;

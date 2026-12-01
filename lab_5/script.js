@@ -21,19 +21,16 @@ const rules = [
     {
         id: "birth",
         label: "Дата народження",
-        // ЧЧ.ЧЧ.ЧЧЧЧ  (день 01-31, місяць 01-12, рік 1900-2026)
         regex: /^(0[1-9]|[12]\d|3[01])\.(0[1-9]|1[0-2])\.(19\d{2}|20[01]\d|202[0-6])$/,
         check: isValidPastDate,
     },
     {
         id: "address",
         label: "Адреса",
-        // м. ЧЧЧЧЧЧ
         regex: /^м\. \d{6}$/,
     },
 ];
 
-// перевірка, що дата реально існує (напр. не 31.02) і не в майбутньому
 function isValidPastDate(value) {
     const [day, month, year] = value.split(".").map(Number);
     const date = new Date(year, month - 1, day);
@@ -77,7 +74,6 @@ form.addEventListener("submit", (event) => {
     showResultWindow(data);
 });
 
-// прибираємо підсвітку, коли користувач виправляє поле
 form.addEventListener("input", (event) => {
     event.target.closest(".form-row")?.classList.remove("error");
 });
@@ -121,9 +117,6 @@ function showResultWindow(data) {
     win.document.close();
 }
 
-// ================= Завдання 2 =================
-// Варіант 4: клітинка №4; dblclick -> зміна кольору побічної діагоналі
-
 const SIZE = 6;
 const VARIANT = 4;
 
@@ -150,17 +143,14 @@ function randomColor() {
 const target = grid.querySelectorAll("td")[VARIANT - 1];
 target.classList.add("target");
 
-// наведення — випадковий колір
 target.addEventListener("mouseover", () => {
     target.style.backgroundColor = randomColor();
 });
 
-// click — колір з палітри
 target.addEventListener("click", () => {
     target.style.backgroundColor = palette.value;
 });
 
-// dblclick — зміна кольору клітинок побічної діагоналі
 target.addEventListener("dblclick", () => {
     grid.querySelectorAll("td.anti-diagonal").forEach((td) => {
         td.style.backgroundColor = randomColor();

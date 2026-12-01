@@ -1,0 +1,76 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+}
+
+.top {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    padding: 10px;
+    background-color: #8c8c8c;
+}
+
+#download {
+    padding: 8px 16px;
+    font-size: 14px;
+    color: #fff;
+    background-color: #343a40;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+#download:hover {
+    background-color: #23272b;
+}
+
+#download:disabled {
+    opacity: 0.6;
+    cursor: default;
+}
+
+.status {
+    margin: 0;
+    min-height: 1.3em;
+    font-size: 22px;
+    color: #343a40;
+}
+
+.status.error {
+    color: #b00020;
+}
+
+.users {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.card {
+    flex: 1 1 180px;
+    background-color: #343a40;
+    color: #fff;
+}
+
+.card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+
+.card .info {
+    padding: 10px 12px;
+    font-size: 14px;
+}
+
+.card .info p {
+    margin: 0 0 10px;
+    overflow-wrap: anywhere;
+}
