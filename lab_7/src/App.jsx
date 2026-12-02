@@ -7,13 +7,11 @@ function App() {
     return (
         <>
             <section className="task">
-                <h1 className="task-title">Завдання 1</h1>
                 <Header name="Пінчук Максим Андрійович" />
                 <Content />
             </section>
 
             <section className="task">
-                <h1 className="task-title">Завдання 2. Галерея товарів</h1>
                 <div className="goods">
                     {goods.map((item) => (
                         <GoodsCard

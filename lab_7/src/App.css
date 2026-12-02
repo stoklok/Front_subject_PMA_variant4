@@ -16,12 +16,6 @@ body {
     padding-top: 24px;
 }
 
-.task-title {
-    font-size: 24px;
-    padding-bottom: 8px;
-    border-bottom: 2px solid #dddddd;
-}
-
 .clickable {
     cursor: pointer;
 }
