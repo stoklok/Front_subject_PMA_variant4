@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Лабораторна робота №8: верстка сайту за зразком. Пінчук М. А., ІА-42">
+    <title>Пінчук М. А., група ІА-42, ЛР-8</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header__inner">
+            <a href="#" class="logo">Design</a>
+
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="burger" aria-label="Меню">
+                <span></span>
+            </label>
+
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li><a href="#" class="nav__link nav__link--active">Home</a></li>
+                    <li class="nav__item--dropdown">
+                        <a href="#" class="nav__link">Dropdown <span class="caret"></span></a>
+                        <ul class="dropdown">
+                            <li><a href="#">Menu One</a></li>
+                            <li><a href="#">Menu Two</a></li>
+                            <li><a href="#">Menu Three</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#" class="nav__link">Inner Page</a></li>
+                    <li><a href="#" class="nav__link">Contact us</a></li>
+                </ul>
+                <a href="#" class="btn btn--outline">Free Templates</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <div class="container hero__inner">
+                <div class="hero__text">
+                    <h1 class="hero__title">Create, Code, and&nbsp;Published.</h1>
+                    <p class="text">
+                        Far far away, behind the word mountains, far from the countries Vokalia
+                        and Consonantia, there live the blind texts. Separated they live in
+                        Bookmarksgrove right at the coast of the Semantics, a large language ocean.
+                    </p>
+                    <a href="#" class="btn btn--primary">Get Started</a>
+
+                    <div class="features">
+                        <div class="feature">
+                            <span class="icon">
+                                <svg viewBox="0 0 40 40"><rect x="8" y="6" width="18" height="24" rx="2"/><path d="M12 12h10M12 17h10M12 22h6"/><path d="M22 26l6-6 6 6-6 6z"/></svg>
+                            </span>
+                            <h3 class="feature__title">High Quality</h3>
+                            <p class="feature__text">Far far away, behind the word mountains, far from the countries</p>
+                        </div>
+                        <div class="feature">
+                            <span class="icon">
+                                <svg viewBox="0 0 40 40"><rect x="6" y="8" width="28" height="20" rx="2"/><path d="M15 34h10M20 28v6"/><circle cx="27" cy="18" r="4"/><path d="M10 22h8M10 17h6"/></svg>
+                            </span>
+                            <h3 class="feature__title">High Quality</h3>
+                            <p class="feature__text">Far far away, behind the word mountains, far from the countries</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero__media">
+                    <span class="hero__shape"></span>
+                    <img class="hero__img" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=700&q=80" alt="Smiling woman">
+                    <blockquote class="hero__quote">
+                        <p>&ldquo;Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. Separated they live in Bookmarksgrove.&rdquo;</p>
+                        <cite>
+                            <strong>Daniella Wood</strong>
+                            founder @ Design Studio
+                        </cite>
+                    </blockquote>
+                </div>
+            </div>
+        </section>
+
+        <section class="stats">
+            <div class="container stats__grid">
+                <div class="stat">
+                    <span class="stat__number">99.55%</span>
+                    <span class="stat__label">Ratings 4.9 from user</span>
+                    <p class="stat__text">Far far away, behind the word mountains.</p>
+                </div>
+                <div class="stat">
+                    <span class="stat__number">98,000+</span>
+                    <span class="stat__label">Happy Customers</span>
+                    <p class="stat__text">Far far away, behind the word mountains.</p>
+                </div>
+                <div class="stat">
+                    <span class="stat__number">99.99%</span>
+                    <span class="stat__label">Server Up time</span>
+                    <p class="stat__text">Far far away, behind the word mountains.</p>
+                </div>
+                <div class="stat">
+                    <span class="stat__number">1M+</span>
+                    <span class="stat__label">Love by our customers</span>
+                    <p class="stat__text">Far far away, behind the word mountains.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="steps">
+            <div class="container">
+                <div class="section-head">
+                    <span class="subtitle">How it works</span>
+                    <h2 class="section-title">Far far away, behind the word mountains, far from the countries Vokalia and Consonantia,</h2>
+                </div>
+
+                <div class="steps__grid">
+                    <div class="step">
+                        <span class="icon">
+                            <svg viewBox="0 0 40 40"><circle cx="18" cy="14" r="7"/><path d="M6 34c1-7 6-11 12-11s11 4 12 11"/><path d="M28 6l6 6M34 6l-6 6"/></svg>
+                        </span>
+                        <h3 class="step__title">1. Create an account</h3>
+                        <p class="text">Connect your store, import your products, then send us your inventory.</p>
+                    </div>
+                    <svg class="step__arrow" viewBox="0 0 60 30"><path d="M2 20 C 18 6, 38 6, 54 16"/><path d="M46 10l8 6-9 4"/></svg>
+                    <div class="step">
+                        <span class="icon">
+                            <svg viewBox="0 0 40 40"><path d="M20 4a10 10 0 0 0-6 18v5h12v-5a10 10 0 0 0-6-18z"/><path d="M15 31h10M17 35h6"/><path d="M33 8l3-2M33 16h4"/></svg>
+                        </span>
+                        <h3 class="step__title">2. Create new orders</h3>
+                        <p class="text">We store your inventory in any combination of our fulfillment centers.</p>
+                    </div>
+                    <svg class="step__arrow" viewBox="0 0 60 30"><path d="M2 20 C 18 6, 38 6, 54 16"/><path d="M46 10l8 6-9 4"/></svg>
+                    <div class="step">
+                        <span class="icon">
+                            <svg viewBox="0 0 40 40"><rect x="9" y="6" width="22" height="16" rx="3"/><path d="M14 14h12"/><path d="M8 34c1-6 6-9 12-9s11 3 12 9z"/></svg>
+                        </span>
+                        <h3 class="step__title">3. Ship and track</h3>
+                        <p class="text">As soon as a customer places an order, we ship it from nearest fulfillment center.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="services">
+            <div class="container services__inner">
+                <div class="services__text">
+                    <span class="subtitle">Services</span>
+                    <h2 class="section-title section-title--left">Far far away, behind the word mountains</h2>
+                    <p class="text">
+                        Far far away, behind the word mountains, far from the countries Vokalia and
+                        Consonantia, there live the blind texts. Separated they live.
+                    </p>
+                    <ul class="checklist">
+                        <li>Behind the word Mountains.</li>
+                        <li>Far far away Mountains.</li>
+                        <li>Large language Ocean.</li>
+                    </ul>
+                    <a href="#" class="btn btn--primary">Get Started</a>
+                </div>
+
+                <div class="services__media">
+                    <span class="services__dots"></span>
+                    <img class="services__img" src="https://images.unsplash.com/photo-1554080353-a576cf803bda?w=700&q=80" alt="Woman with a camera">
+                </div>
+            </div>
+        </section>
+
+        <section class="testimonials">
+            <div class="container testimonials__inner">
+                <button type="button" class="slider__arrow slider__arrow--prev" aria-label="Previous">&larr;</button>
+
+                <div class="slider">
+                    <div class="slide slide--active">
+                        <img class="slide__avatar" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=160&h=160&fit=crop&q=80" alt="Adam Aderson">
+                        <p class="slide__quote">&ldquo;There live the blind texts. Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language ocean.&rdquo;</p>
+                        <strong class="slide__name">Adam Aderson</strong>
+                        <span class="slide__role">Head of business development @ Design Studio</span>
+                    </div>
+                    <div class="slide">
+                        <img class="slide__avatar" src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=160&h=160&fit=crop&q=80" alt="Emma Collins">
+                        <p class="slide__quote">&ldquo;Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.&rdquo;</p>
+                        <strong class="slide__name">Emma Collins</strong>
+                        <span class="slide__role">Product designer @ Design Studio</span>
+                    </div>
+                    <div class="slide">
+                        <img class="slide__avatar" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=160&h=160&fit=crop&q=80" alt="Sophia Turner">
+                        <p class="slide__quote">&ldquo;A small river named Duden flows by their place and supplies it with the necessary regelialia.&rdquo;</p>
+                        <strong class="slide__name">Sophia Turner</strong>
+                        <span class="slide__role">Marketing manager @ Design Studio</span>
+                    </div>
+
+                    <div class="slider__dots">
+                        <button type="button" class="slider__dot slider__dot--active" aria-label="Slide 1"></button>
+                        <button type="button" class="slider__dot" aria-label="Slide 2"></button>
+                        <button type="button" class="slider__dot" aria-label="Slide 3"></button>
+                    </div>
+                </div>
+
+                <button type="button" class="slider__arrow slider__arrow--next" aria-label="Next">&rarr;</button>
+            </div>
+        </section>
+
+        <section class="blog">
+            <div class="container">
+                <div class="section-head">
+                    <span class="subtitle">Blog</span>
+                    <h2 class="section-title">Latest Blog Posts</h2>
+                </div>
+
+                <div class="blog__grid">
+                    <article class="post">
+                        <time class="post__date" datetime="2020-05-12">May 12th, 2020</time>
+                        <h3 class="post__title"><a href="#">Far far away, behind the word mountains</a></h3>
+                        <p class="post__text">Far far away, behind the word mountains, far from the countries Vokalia and Consonantia.</p>
+                    </article>
+                    <article class="post">
+                        <time class="post__date" datetime="2020-05-12">May 12th, 2020</time>
+                        <h3 class="post__title"><a href="#">Far far away, behind the word mountains</a></h3>
+                        <p class="post__text">Far far away, behind the word mountains, far from the countries Vokalia and Consonantia.</p>
+                    </article>
+                    <article class="post">
+                        <time class="post__date" datetime="2020-05-12">May 12th, 2020</time>
+                        <h3 class="post__title"><a href="#">Far far away, behind the word mountains</a></h3>
+                        <p class="post__text">Far far away, behind the word mountains, far from the countries Vokalia and Consonantia.</p>
+                    </article>
+                    <article class="post">
+                        <time class="post__date" datetime="2020-05-12">May 12th, 2020</time>
+                        <h3 class="post__title"><a href="#">Far far away, behind the word mountains</a></h3>
+                        <p class="post__text">Far far away, behind the word mountains, far from the countries Vokalia and Consonantia.</p>
+                    </article>
+                    <article class="post">
+                        <time class="post__date" datetime="2020-05-12">May 12th, 2020</time>
+                        <h3 class="post__title"><a href="#">Far far away, behind the word mountains</a></h3>
+                        <p class="post__text">Far far away, behind the word mountains, far from the countries Vokalia and Consonantia.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>
